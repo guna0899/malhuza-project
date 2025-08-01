@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Isi - Presentasi Malhuza</title>
+    
+    <!-- MEMAKAI TAILWIND CSS UNTUK DESAIN YANG LEBIH BAIK -->
+    <!-- Catatan: Tambahkan link ini ke semua file HTML kamu agar tampilannya konsisten -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Import Font Kustom dari Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* Menambahkan font kustom ke Tailwind */
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .font-serif-display {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen p-4">
+
+    <!-- Kontainer utama dengan rasio 16:9 seperti slide presentasi -->
+    <div class="w-full max-w-5xl aspect-video bg-[#FDFBF5] rounded-xl shadow-2xl p-8 md:p-12 flex flex-col relative overflow-hidden">
+        
+        <!-- Tombol kembali ke slide cover -->
+        <a href="index.html" class="absolute top-6 left-6 text-[#6b4f42] hover:text-[#4a3229] transition-colors flex items-center gap-2 text-sm font-semibold z-10">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256"><path d="M128,24a104,104,0,1,0,104,104A104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm40-88a8,8,0,0,1-8,8H107.31l18.35,18.34a8,8,0,0,1-11.32,11.32l-32-32a8,8,0,0,1,0-11.32l32-32a8,8,0,0,1,11.32,11.32L107.31,120H160A8,8,0,0,1,168,128Z"></path></svg>
+            Kembali
+        </a>
+
+        <!-- Judul Halaman -->
+        <div class="text-center mb-8 md:mb-12">
+            <h1 class="font-serif-display text-4xl md:text-5xl text-[#6b4f42]">Daftar Isi</h1>
+            <p class="text-gray-500 mt-2">Pilih bagian yang ingin Anda lihat</p>
+        </div>
+
+        <!-- Grid untuk item menu yang lebih menarik -->
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6 flex-grow">
+            
+            <!-- Item 1: Introduction -->
+            <a href="03-introduction.html" class="group bg-white rounded-lg p-6 flex flex-col items-center justify-center text-center shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+                <div class="mb-3 text-3xl text-[#6b4f42] group-hover:text-[#5a4237] transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,228,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm-8-40a8,8,0,0,1-8-8V128a8,8,0,0,1,16,0v40A8,8,0,0,1,120,176Zm0-72a12,12,0,1,1,12-12A12,12,0,0,1,120,104Z"></path></svg>
+                </div>
+                <h3 class="font-semibold text-lg text-[#6b4f42] group-hover:text-[#5a4237] transition-colors">Introduction</h3>
+            </a>
+
+            <!-- Item 2: Motto Toko -->
+            <a href="04-motto.html" class="group bg-white rounded-lg p-6 flex flex-col items-center justify-center text-center shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+                <div class="mb-3 text-3xl text-[#6b4f42] group-hover:text-[#5a4237] transition-colors">
+                     <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor" viewBox="0 0 256 256"><path d="M232,80v64a8,8,0,0,1-16,0V99.89l-65.37,65.37a8,8,0,0,1-11.32,0L96,132,36.69,191.31a8,8,0,0,1-11.32-11.32L84.69,120,118,153.31l60-60V80a8,8,0,0,1,16,0Zm-40-48a56,56,0,1,0-56,56A56.06,56.06,0,0,0,192,32Zm-56,88a40,40,0,1,1,40-40A40,40,0,0,1,136,120Z"></path></svg>
+                </div>
+                <h3 class="font-semibold text-lg text-[#6b4f42] group-hover:text-[#5a4237] transition-colors">Motto Toko</h3>
+            </a>
+            
+            <!-- Item 3: Logo & Nama -->
+            <a href="05-logo.html" class="group bg-white rounded-lg p-6 flex flex-col items-center justify-center text-center shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+                <div class="mb-3 text-3xl text-[#6b4f42] group-hover:text-[#5a4237] transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor" viewBox="0 0 256 256"><path d="M149.08,218.27a8,8,0,0,1-8.55,1.73,128,128,0,0,1-101-101,8,8,0,0,1,9.78-9.78,128.14,128.14,0,0,1,40-6.44,8,8,0,0,1,8.53,6.13,112.17,112.17,0,0,0,35.13,35.13,8,8,0,0,1,6.13,8.53,128.14,128.14,0,0,1-6.44,40A8,8,0,0,1,149.08,218.27ZM224,128a96,96,0,0,1-96,96,112,112,0,0,0,84.49-167.51A112,112,0,0,0,44.49,71.51,96,96,0,1,1,224,128Z"></path></svg>
+                </div>
+                <h3 class="font-semibold text-lg text-[#6b4f42] group-hover:text-[#5a4237] transition-colors">Logo & Nama</h3>
+            </a>
+            
+            <!-- Item 4: Informasi Produk -->
+            <a href="06-produk.html" class="group bg-white rounded-lg p-6 flex flex-col items-center justify-center text-center shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+                <div class="mb-3 text-3xl text-[#6b4f42] group-hover:text-[#5a4237] transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor" viewBox="0 0 256 256"><path d="M230.92,212c-1.25-1.25-2.94-2-4.74-2s-3.49.75-4.74,2L208,225.35l-13.43-13.43c-1.25-1.25-2.94-2-4.74-2s-3.49.75-4.74,2L171.65,225.35l-13.43-13.43c-1.25-1.25-2.94-2-4.74-2s-3.49.75-4.74,2L135.3,225.35l-13.43-13.43c-1.25-1.25-2.94-2-4.74-2s-3.49.75-4.74,2L99,225.35,85.53,212c-1.25-1.25-2.94-2-4.74-2s-3.49.75-4.74,2L62.63,225.35,49.2,212c-1.25-1.25-2.94-2-4.74-2s-3.49.75-4.74,2L25.08,225.35c-2.62,2.62-2.62,6.86,0,9.48,1.25,1.25,2.94,2,4.74,2s3.49-.75,4.74-2L48,223.47l13.43,13.43c1.25,1.25,2.94,2,4.74,2s3.49-.75,4.74-2L84.35,223.47l13.43,13.43c1.25,1.25,2.94,2,4.74,2s3.49-.75,4.74-2L120.7,223.47l13.43,13.43c1.25,1.25,2.94,2,4.74,2s3.49-.75,4.74-2L157.05,223.47l13.43,13.43c1.25,1.25,2.94,2,4.74,2s3.49-.75,4.74-2L193.37,223.47l13.43,13.43c1.25,1.25,2.94,2,4.74,2s3.49-.75,4.74-2l14.64-14.64c2.62-2.62,2.62-6.86,0-9.48ZM224,128a96,96,0,1,0-96,96,96.11,96.11,0,0,0,96-96ZM128,48a80,80,0,1,1-80,80,80.09,80.09,0,0,1,80-80Z"></path></svg>
+                </div>
+                <h3 class="font-semibold text-lg text-[#6b4f42] group-hover:text-[#5a4237] transition-colors">Informasi Produk</h3>
+            </a>
+            
+            <!-- Item 5: Cara Checkout -->
+            <a href="07-cara-co.html" class="group bg-white rounded-lg p-6 flex flex-col items-center justify-center text-center shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+                <div class="mb-3 text-3xl text-[#6b4f42] group-hover:text-[#5a4237] transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor" viewBox="0 0 256 256"><path d="M224,160H200a8,8,0,0,0-8,8v40a8,8,0,0,1-8,8H72a8,8,0,0,1-8-8V48a8,8,0,0,1,8-8H184a8,8,0,0,1,8,8v40a8,8,0,0,0,16,0V48a24,24,0,0,0-24-24H72A24,24,0,0,0,48,48V208a24,24,0,0,0,24,24H184a24,24,0,0,0,24-24V168A8,8,0,0,0,224,160Zm-40-24.69V112a8,8,0,0,0-8-8H115.31l18.35-18.34a8,8,0,0,0-11.32-11.32l-32,32a8,8,0,0,0,0,11.32l32,32a8,8,0,0,0,11.32-11.32L115.31,144H176A8,8,0,0,0,184,135.31Z"></path></svg>
+                </div>
+                <h3 class="font-semibold text-lg text-[#6b4f42] group-hover:text-[#5a4237] transition-colors">Cara Checkout</h3>
+            </a>
+            
+            <!-- Item 6: Kosong untuk estetika -->
+            <div class="hidden md:flex bg-gray-50 rounded-lg p-6 items-center justify-center shadow-inner">
+                <img src="images/logo.png" alt="Mini Logo" class="h-12 opacity-30">
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cover - Presentasi Malhuza</title>
+    
+    <!-- Link ke Tailwind CSS (Wajib ada di setiap file) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Import Font Kustom dari Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* Menambahkan font kustom ke Tailwind */
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .font-serif-display {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen p-4">
+
+    <!-- Kontainer utama dengan rasio 16:9 -->
+    <div class="w-full max-w-5xl aspect-video bg-[#FDFBF5] rounded-xl shadow-2xl p-8 flex flex-col items-center justify-center text-center relative overflow-hidden">
+        
+        <!-- Dekorasi Latar Belakang (Opsional, untuk estetika) -->
+        <div class="absolute -top-1/4 -right-1/4 w-96 h-96 bg-[#6b4f42]/5 rounded-full"></div>
+        <div class="absolute -bottom-1/4 -left-1/4 w-96 h-96 bg-[#6b4f42]/5 rounded-full"></div>
+
+        <!-- Konten Utama -->
+        <div class="z-10">
+            <!-- Pastikan path logo benar, ada di folder images -->
+            <!-- DIUBAH: Menggunakan inline style untuk ukuran yang pasti -->
+            <img src="images/logo.png" alt="Logo Malhuza" class="mx-auto mb-4" style="height: 300px;">
+            
+            <h1 class="font-serif-display text-5xl md:text-6xl text-[#6b4f42] mb-3">Malhuza Official</h1>
+            
+            <p class="text-lg text-gray-500 mb-8">Konsep Desain Website & Branding</p>
+            
+            <!-- Tombol untuk ke slide berikutnya -->
+            <a href="02-daftar-isi.html" class="bg-[#6b4f42] text-white font-semibold py-3 px-10 rounded-full text-lg hover:bg-[#5a4237] transition-all duration-300 shadow-lg hover:shadow-xl">
+                Mulai
+            </a>
+        </div>
+    </div>
+</body>
+</html>
